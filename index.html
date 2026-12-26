@@ -20,7 +20,7 @@ footer{color:#c7d6dd;font-weight:400}a{color:inherit;text-underline-offset:.23em
 <body><main>
 <header>Дальняя дуга</header><h1>Долг человека</h1>
 <section><span id="status" role="status">Загрузка игры</span><output id="amount" aria-live="off"></output></section>
-<progress aria-label="Загружено" max="34090664" value="0"></progress>
+<progress aria-label="Загружено" max="34090773" value="0"></progress>
 <footer><span>Версия 0.39.0</span><a id="direct" href="./game.html?v=0.39.0">Открыть напрямую</a></footer>
 <noscript>Для запуска игры включите JavaScript.</noscript>
 </main>
@@ -124,7 +124,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   const label=document.getElementById('status'),amount=document.getElementById('amount')
   const bar=document.querySelector('progress'),size=bar.max
   if(location.protocol==='file:'||!window.crypto?.subtle){location.replace(direct.href);return}
-  const digest='5136ad1266aab23027b629cbb1931670b06d6539c0e1565eca374e455dc6d04a'
+  const digest='62df2795e8fb72bd7aefff9f86cddb2ddcd9fd2fb7e79288542fdf8bb06c9234'
   const update=n=>{
     bar.value=n
     amount.textContent=(n/1e6).toFixed(1).replace('.',',')+' / '+(size/1e6).toFixed(1).replace('.',',')+' МБ'
